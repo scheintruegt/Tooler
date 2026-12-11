@@ -58,7 +58,7 @@ except ImportError:
 
 CMD = [sys.executable, "-m", "reanimdl"]
 DEFAULT_DIR = Path.home() / "Videos" / "Anime"
-CONFIG_FILE = Path(__file__).parent / "anime_config.json"
+CONFIG_FILE = Path(__file__).parent / "config.json"
 
 
 if os.name == "nt":
