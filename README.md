@@ -1,4 +1,4 @@
-# AniBrary (tooler)
+# Tooler 
 
 `tooler.py` is a small terminal anime downloader. It searches for titles, downloads episodes via [`reanimdl`](https://pypi.org/project/reanimdl/), and can then upload the finished files to your own server over SFTP.
 
